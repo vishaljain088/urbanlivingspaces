@@ -17,3 +17,4 @@ Plain HTML/CSS/JS. No build step, no backend.
 ## Deploy
 - **GitHub Pages:** push, then Settings → Pages → deploy from branch root.
 - **Netlify / Vercel / Azure Static Web Apps:** point to this folder; no build command, output directory `.`.
+- 
